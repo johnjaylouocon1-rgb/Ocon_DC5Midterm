@@ -39,6 +39,12 @@ const showingNavigationDropdown = ref(false);
                                 >
                                     Dashboard
                                 </NavLink>
+                                <NavLink
+                                    :href="route('Announcement')"
+                                    :active="route().current('Announcement')"
+                                >
+                                    Announcement
+                                </NavLink>
                             </div>
                         </div>
 
